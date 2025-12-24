@@ -1,0 +1,57 @@
+
+/*Remove*/
+/*#Displays {background-image: url(":/images/background_800x600.png")}*/
+#Displays {background: transparent}
+
+QRadioButton::indicator {width: 26px;height: 26px;}
+
+
+#_background{background-color:#8C8C8C;}
+
+
+#_widgetGridControlReight {background-color:#393940;}
+#_widgetGridControl {background-color:#393940;margin-bottom: 5px;}
+#_widgetGridControlLeftSend {background-color:#2D2D2F; margin:0;}
+#_widgetGridControlReightShort {background-color:#2D2D2F;}
+#_widgetGridCenter {background-color:white;}
+#MainView{background-color:#2D2D2F;}
+#_widgetGridControlDock {background-color:white;}
+#_widgetDock {background-color:#393940;color : white;font: 13pt 'Roboto';titlebar-close-icon: url(close.png);titlebar-normal-icon:url(expand.png);}
+#_widgetDock:close-button {background-color:#393940;border:#393940;}
+#_widgetDock:float-button {background-color:#393940;border:#393940;}
+
+#_colorDopButton{background-color:#5D43BA;}
+#_qScrollBar {background:#393940;width:10px;border:none;border-radius:0px;}
+
+#_widgetWindows {background-color:#2D2D2F; border-radius: 0px; margin-left:8px; color : white;}
+#_widgetSetPointMap {background-color:black; border-radius: 2px; margin-left:8px; color : white;}
+#_widgetWindows1 {border-radius: 0px; margin-left:8px; color : white;}
+#_widgetWindows2 {background-color:#AEAEAE; border-radius: 4px; margin-left:8px; color : white; border: 1px solid black;}
+#_widgetWindows3 {background-color:#AEAEAE; border-radius: 4px; margin-left:8px; margin-top:4px; margin-bottom:8px; color : white; border: 1px solid black;}
+#_butNew {background-color:#2D2D2F; border-radius: 0px; color : white;}
+#_widgetTextEdit {background-color:#393940; border-radius: 0px; color : white;}
+
+#_line{background-color: black; border-radius: 0px; margin-left:0px; color : white;}
+#_butMap {background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop:0 #818181,stop:0.2 #A1A1A1,stop:0.5 #C4C4C4,stop:0.8 #E0E0E0, stop:1 #A2A2A2); border-radius: 4px; border: 1px solid black; color : black;}
+#_butMap:focus:pressed{ background-color:  #AEAEAE; }
+#_labelStyle {margin:0px,0px,0px,0px; color:black;font: 11pt 'Roboto'; qproperty-alignment: AlignCenter;}
+#_labelStyle1 {margin-right:24px; background-color:#AEAEAE; color:black;font: 11pt 'Roboto';border: 1px solid black;}
+
+#_butStatus1 {background-color:#2; border-radius: 0px; color : black; border: 1px solid black;}
+#_butStatus1:checked{ background-color:  #393940; }
+
+/*#_slider {margin-top: 10px;margin-lesft:50px; min-width: 20px;max-width: 20px;}*/
+#_slider::groove:vertical {height: 130;width: 5px;margin: 0px;background-color: white;border-radius: 2px;}
+#_slider::handle:vertical {background-color: #00BF0E;border: 1px solid #00BF0E;height: 16px;width: 16px; margin: -4px -7px;border-radius: 8px;padding: 0;}
+
+#_slider::sub-page:vertical {background: #00BF0E;border-radius: 24px; color:#00BF0E;}
+
+#_slider::add-page:vertical {background: white;border-radius: 24px;}
+#_slider::tickmarks:vertical {background: #8C8C8C; /* или #aaa */width: 2px;}
+
+#_butAuto {margin-left:8px; background: qlineargradient(x1: 0, y1: 0, x2: 0, y2: 1, stop:0 #818181,stop:0.2 #A1A1A1,stop:0.5 #C4C4C4,stop:0.8 #E0E0E0, stop:1 #A2A2A2); border-radius: 4px; border: 1px solid black; color : black;}
+#_butAuto:focus:pressed{ background-color:  #AEAEAE;
+
+
+
+
